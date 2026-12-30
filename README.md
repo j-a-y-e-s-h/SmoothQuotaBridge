@@ -1,4 +1,14 @@
-# Smooth quota bridge v3.2.1 for Windows — automatic manager detection
+# SmoothQuotaBridge
+
+[![Windows tests](https://github.com/j-a-y-e-s-h/SmoothQuotaBridge/actions/workflows/windows-tests.yml/badge.svg)](https://github.com/j-a-y-e-s-h/SmoothQuotaBridge/actions/workflows/windows-tests.yml)
+
+Lightweight, read-only AI quota cache bridge for [Smooth](https://github.com/fursonek/smooth) on Windows 10/11. Supports Draculabo Antigravity Manager, lbjlaq Antigravity Tools and Cindy. It merges available cached quota snapshots without contacting provider APIs or exporting credentials.
+
+**Current version:** 3.2.1. This is an independent community project, not an official integration. Cached limits can be stale; refresh the provider apps themselves for current data.
+
+**Validation:** Synthetic account and SQLite fixtures run on Windows PowerShell 5.1 and PowerShell 7. Windows CI also installs the silent scheduled task with isolated inputs, executes it, verifies success, and uninstalls it. No real accounts or API keys are needed for tests.
+
+Developed with AI assistance. Please report bugs using synthetic or redacted data only; never attach account databases, tokens, or actual quota JSON containing private labels.
 
 ## Install
 
