@@ -1,0 +1,14 @@
+# Never commit runtime data or account snapshots
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+ai-limits.json
+status.json
+config.json
+account-labels.json
+nicknames.json
+Run.ps1
+*.tmp
+*.bak
+*.zip
